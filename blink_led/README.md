@@ -1,35 +1,16 @@
- Blink LED con ESP32
+Blink LED con Timer — ESP32
+ -Descripción
 
-##  Descripción
+Este proyecto consiste en encender y apagar un LED conectado a un ESP32 utilizando un temporizador por software (timer). El parpadeo del LED se realiza automáticamente a intervalos definidos sin necesidad de usar retardos bloqueantes.
 
-Este proyecto consiste en el control de un LED utilizando un microcontrolador ESP32 y el framework ESP-IDF.  
-El programa configura un pin digital como salida y hace que el LED parpadee encendiéndose y apagándose cada segundo.
+El objetivo es comprender el uso de timers, manejo de GPIO y programación básica en ESP-IDF.
 
-Esta práctica permite comprender el manejo básico de GPIO en sistemas embebidos.
+ -Funcionamiento
 
+Se configura un pin GPIO como salida.
 
-## Requisitos
+Se inicializa un temporizador.
 
-- Tarjeta ESP32
-- Cable USB
-- ESP-IDF instalado
-- Visual Studio Code 
+El timer cambia el estado del LED periódicamente.
 
-##  Funcionamiento
-
-El programa realiza las siguientes acciones:
-
-1. Inicializa el pin GPIO como salida digital
-2. Enciende el LED
-3. Espera 1 segundo
-4. Apaga el LED
-5. Repite el proceso indefinidamente
-
-##  Compilación y carga
-
-Desde la terminal de ESP-IDF:
-
-```bash
-idf.py build
-idf.py flash
-idf.py monitor
+El LED parpadea de forma continua.
